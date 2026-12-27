@@ -1,0 +1,17 @@
+{
+  "id": "s2",
+  "title": {
+    "hinglish": "Adhoora",
+    "english": "Unfinished"
+  },
+  "voices": {
+    "hinglish": {
+      "speaker": "sunny_hi_reels",
+      "pace": 1.12
+    },
+    "english": {
+      "speaker": "sunny_en_social",
+      "pace": 1.08
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "ep1",
+  "number": 1,
+  "title": {
+    "hinglish": "Saat",
+    "english": "Seven"
+  },
+  "lines": [
+    {
+      "speech": "इस town में, जो काम तुम अधूरा छोड़ते हो, वो रात को एक डब्बा बन के तुम्हारे दरवाज़े पर आ जाता है.",
+      "hinglish": "Is town mein, jo kaam tum adhoora chhodte ho, wo raat ko ek dabba ban ke tumhare darwaze par aa jaata hai.",
+      "english": "In this town, any work you leave unfinished turns into a box, and shows up at your door at night.",
+      "part": {
+        "hinglish": "Rule",
+        "english": "The rule"
+      }
+    },
+    {
+      "speech": "डब्बे पर एक number होता है. तुमने वो काम कितनी बार छोड़ा.",
+      "hinglish": "Dabbe par ek number hota hai. Tumne wo kaam kitni baar chhoda.",
+      "english": "There's a number on the box. How many times you gave up on it."
+    },
+    {
+      "speech": "ज़्यादातर लोगों के डब्बे पर एक लिखा होता है. हलवाई का डब्बा तो लड्डू जितना था. उसने चाय से पहले काम ख़त्म किया, और डब्बा ग़ायब.",
+      "hinglish": "Zyadatar logon ke dabbe par ek likha hota hai. Halwai ka dabba toh laddoo jitna tha. Usne chai se pehle kaam khatam kiya, aur dabba gayab.",
+      "english": "Most people get a one. The sweet-maker's box was the size of a laddoo. He finished the work before his tea, and the box was gone."
+    },
+    {
+      "speech": "फिर मेरा डब्बा आया. वो दरवाज़े से अंदर ही नहीं गया. उस पर लिखा था, सात.",
+      "hinglish": "Phir mera dabba aaya. Wo darwaze se andar hi nahi gaya. Us par likha tha, saat.",
+      "english": "Then mine came. It didn't fit through the door. The number on it was seven."
+    },
+    {
+      "speech": "अंदर क्या है, मुझे पता था. वही एक काम, जो मैं चार साल से कल पर डाल रहा हूँ.",
+      "hinglish": "Andar kya hai, mujhe pata tha. Wahi ek kaam, jo main chaar saal se kal par daal raha hoon.",
+      "english": "I knew what was inside. The one thing I've been pushing to tomorrow for four years.",
+      "own": {
+        "speech": "अंदर क्या है, मुझे पता था. {work}. वही एक काम, जो मैं चार साल से कल पर डाल रहा हूँ.",
+        "hinglish": "Andar kya hai, mujhe pata tha. {work}. Wahi ek kaam, jo main chaar saal se kal par daal raha hoon.",
+        "english": "I knew what was inside. {work}. The one thing I've been pushing to tomorrow for four years."
+      }
+    },
+    {
+      "speech": "Town में किसी ने तीन से ऊपर का number नहीं देखा था. बच्चे मेरा डब्बा देखने आते थे. दो रुपये ticket.",
+      "hinglish": "Town mein kisi ne teen se upar ka number nahi dekha tha. Bachche mera dabba dekhne aate the. Do rupaye ticket.",
+      "english": "Nobody in town had ever seen a number above three. Kids came to look at my box. Two rupees a ticket.",
+      "part": {
+        "hinglish": "Adhoora",
+        "english": "Unfinished"
+      }
+    },
+    {
+      "speech": "School में मेरा नाम ही अधूरा पड़ गया. Teacher attendance में भी यही बुलाते थे.",
+      "hinglish": "School mein mera naam hi Adhoora pad gaya. Teacher attendance mein bhi yahi bulaate the.",
+      "english": "At school my name became Unfinished. The teacher used it for attendance."
+    },
+    {
+      "speech": "सबसे ज़्यादा हँसता था वीर. उसके दरवाज़े पर आज तक एक भी डब्बा नहीं आया. एक भी नहीं.",
+      "hinglish": "Sabse zyada hansta tha Veer. Uske darwaze par aaj tak ek bhi dabba nahi aaya. Ek bhi nahi.",
+      "english": "The one who laughed the most was Veer. No box had ever come to his door. Not one."
+    },
+    {
+      "speech": "तो मैंने डब्बे पर एक चादर डाल दी, और चार साल तक उसे table बोलता रहा.",
+      "hinglish": "Toh maine dabbe par ek chaadar daal di, aur chaar saal tak use table bolta raha.",
+      "english": "So I threw a sheet over the box, and for four years I called it a table."
+    },
+    {
+      "speech": "कल रात, बारह सैंतालीस पर, table ने दस्तक दी.",
+      "hinglish": "Kal raat, barah saintaalis par, table ne dastak di.",
+      "english": "Last night, at twelve forty-seven, the table knocked.",
+      "part": {
+        "hinglish": "Dastak",
+        "english": "The knock"
+      }
+    },
+    {
+      "speech": "अंदर से. एक बार. फिर एक बार और. मैंने गिना. पूरी सात.",
+      "hinglish": "Andar se. Ek baar. Phir ek baar aur. Maine gina. Poori saat.",
+      "english": "From the inside. Once. Then again. I counted. Exactly seven."
+    },
+    {
+      "speech": "मैंने कान लगाया. अंदर से एक आवाज़ आई. और वो आवाज़ मेरी थी.",
+      "hinglish": "Maine kaan lagaya. Andar se ek awaaz aayi. Aur wo awaaz meri thi.",
+      "english": "I put my ear to it. A voice came from inside. And the voice was mine."
+    },
+    {
+      "speech": "उसने बस इतना कहा. वीर से पूछ, उसके डब्बे कहाँ जाते हैं.",
+      "hinglish": "Usne bas itna kaha. Veer se poochh, uske dabbe kahan jaate hain.",
+      "english": "It said only this. Ask Veer where his boxes go."
+    }
+  ],
+  "fork": {
+    "question": {
+      "speech": "डब्बा खोलूँ, या पहले वीर के घर जाऊँ?",
+      "hinglish": "Dabba kholoon, ya pehle Veer ke ghar jaoon?",
+      "english": "Do I open the box, or go to Veer's house first?"
+    },
+    "A": {
+      "hinglish": "Dabba khol do",
+      "english": "Open the box",
+      "means": "Open the box right now, tonight, and look inside it."
+    },
+    "B": {
+      "hinglish": "Veer ke ghar jao",
+      "english": "Go to Veer's house",
+      "means": "Leave the box closed and go to Veer's house first."
+    }
+  }
+}
