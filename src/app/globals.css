@@ -1,26 +1,204 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* One desk at night: light type on a dark room, one lamp-amber accent. */
+@theme {
+  --color-accent: #f0ad55;
+  --color-night: #0a0c12;
+  --color-panel: #1b1f2a;
+  --color-ink: #f4ecdd;
+  --color-ink-soft: #a6a8ae;
 }
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html,
+body {
+  height: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-night);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+  font-weight: 450;
+  line-height: 1.55;
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-night);
+}
+/* The room fills the top of a phone, or the left of a laptop, and fades into the dark. */
+.room {
+  view-transition-name: room;
+  bottom: 24dvh;
+  background: var(--color-night);
+}
+.room-shade {
+  background:
+    linear-gradient(to bottom, rgb(10 12 18 / 0.72), transparent 24%),
+    linear-gradient(to top, var(--color-night), rgb(10 12 18 / 0.75) 14%, transparent 34%);
+}
+.screen-view {
+  min-height: 46dvh;
+}
+.screen-words {
+  view-transition-name: words;
+  padding-top: 3.5rem;
+  padding-bottom: calc(6.5rem + env(safe-area-inset-bottom));
+  background: linear-gradient(transparent, rgb(10 12 18 / 0.9) 4rem);
+}
+@media (min-width: 64rem) {
+  .screen {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(24rem, 31vw);
+  }
+  .room {
+    bottom: 0;
+    right: 22vw;
+  }
+  .room-shade {
+    background:
+      linear-gradient(to left, var(--color-night) 9%, rgb(10 12 18 / 0.9) 15%, transparent 34%),
+      linear-gradient(to bottom, rgb(10 12 18 / 0.6), transparent 26%),
+      linear-gradient(to top, rgb(10 12 18 / 0.88) 4%, transparent 26%);
+  }
+  .screen-view {
+    position: sticky;
+    top: 0;
+    height: 100dvh;
+    padding-bottom: 6.5rem;
+  }
+  .screen-words {
+    justify-content: center;
+    background: none;
+    padding: 2.5rem 3rem 6.5rem 0.5rem;
+  }
+}
+/* Handwriting on the notebook. */
+.hand {
+  color: #1d2a5c;
+  font-family: var(--font-kalam), cursive;
+}
+@keyframes write-in {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 -5% 0 0);
+  }
+}
+.write-in {
+  animation: write-in 1100ms linear both;
+}
+.title {
+  font-size: 1.625rem;
+  font-weight: 600;
+  letter-spacing: -0.022em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+/* The words being spoken. */
+.caption {
+  font-size: clamp(1.625rem, 6.4vw, 2.5rem);
+  font-weight: 750;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  text-align: center;
+  text-shadow:
+    0 0 2px #000,
+    0 2px 14px rgb(0 0 0 / 0.75);
+}
+/* New content rises out of a slight blur, one item after another. */
+@keyframes arrive {
+  from {
+    opacity: 0;
+    filter: blur(6px);
+    transform: translateY(8px);
+  }
+}
+.arrive > * {
+  animation: arrive 520ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+.arrive > :nth-child(2) {
+  animation-delay: 50ms;
+}
+.arrive > :nth-child(3) {
+  animation-delay: 100ms;
+}
+.arrive > :nth-child(n + 4) {
+  animation-delay: 150ms;
+}
+/* Between screens the room dissolves slowly and the words change fast. */
+::view-transition-group(room) {
+  animation-duration: 800ms;
+}
+::view-transition-old(room),
+::view-transition-new(room) {
+  animation-duration: 800ms;
+  animation-timing-function: ease-in-out;
+}
+::view-transition-old(words) {
+  animation-duration: 180ms;
+}
+::view-transition-new(words) {
+  animation: none;
+}
+::view-transition-group(dock) {
+  z-index: 10;
+}
+/* The episode progress bar. */
+.tape-bar {
+  appearance: none;
+  height: 2.75rem;
+  background: transparent;
+  cursor: pointer;
+}
+.tape-bar::-webkit-slider-runnable-track {
+  height: 2px;
+  background: linear-gradient(currentColor 0 0) 0 / var(--fill, 0%) 100% no-repeat
+    color-mix(in srgb, currentColor 30%, transparent);
+}
+.tape-bar::-moz-range-track {
+  height: 2px;
+  background: color-mix(in srgb, currentColor 30%, transparent);
+}
+.tape-bar::-moz-range-progress {
+  height: 2px;
+  background: currentColor;
+}
+.tape-bar::-webkit-slider-thumb {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.tape-bar::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  border-radius: 50%;
+  background: currentColor;
+}
+.tape-bar:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
