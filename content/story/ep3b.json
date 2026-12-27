@@ -1,0 +1,94 @@
+{
+  "id": "ep3b",
+  "number": 3,
+  "title": {
+    "hinglish": "Chhe",
+    "english": "Six"
+  },
+  "lines": [
+    {
+      "speech": "मैंने मना कर दिया. फिर उसी रात, उसी table पर, मैंने फिर से कोशिश की.",
+      "hinglish": "Maine mana kar diya. Phir usi raat, usi table par, maine phir se koshish ki.",
+      "english": "I said no. And that same night, at that same table, I tried again.",
+      "part": {
+        "hinglish": "Number",
+        "english": "The number"
+      },
+      "own": {
+        "speech": "मैंने मना कर दिया. फिर उसी रात, उसी table पर, फिर से {work}. {n} कोशिशें. {detail}",
+        "hinglish": "Maine mana kar diya. Phir usi raat, usi table par, phir se {work}. {n} koshishein. {detail}",
+        "english": "I said no. And that same night, at that same table, {work} again. {n} attempts. {detail}"
+      }
+    },
+    {
+      "speech": "सुबह डब्बे पर लिखा था, छह.",
+      "hinglish": "Subah dabbe par likha tha, chhe.",
+      "english": "In the morning the box said six."
+    },
+    {
+      "speech": "इस town में number बढ़ते हैं. कभी किसी ने number घटते हुए नहीं देखा था.",
+      "hinglish": "Is town mein number badhte hain. Kabhi kisi ne number ghatte hue nahi dekha tha.",
+      "english": "In this town, numbers go up. Nobody had ever seen one go down."
+    },
+    {
+      "speech": "दोपहर तक मेरे घर के बाहर line लग गई. इस बार कोई हँस नहीं रहा था.",
+      "hinglish": "Dopahar tak mere ghar ke bahar line lag gayi. Is baar koi hans nahi raha tha.",
+      "english": "By noon there was a line outside my house. This time nobody was laughing."
+    },
+    {
+      "speech": "सबसे आगे हलवाई था. उसने धीरे से कहा, मैं कुछ बनाना चाहता था. लड्डू से पहले. याद नहीं आ रहा, क्या.",
+      "hinglish": "Sabse aage halwai tha. Usne dheere se kaha, main kuch banana chaahta tha. Laddoo se pehle. Yaad nahi aa raha, kya.",
+      "english": "The sweet-maker was at the front. He said quietly, there was something I wanted to make. Before the laddoos. I can't remember what.",
+      "part": {
+        "hinglish": "Halwai",
+        "english": "The sweet-maker"
+      }
+    },
+    {
+      "speech": "फिर teacher. फिर मेरी माँ. सबका एक ही सवाल. हमने क्या छोड़ा था?",
+      "hinglish": "Phir teacher. Phir meri maa. Sabka ek hi sawaal. Humne kya chhoda tha?",
+      "english": "Then the teacher. Then my mother. They all asked the same thing. What did we give up?"
+    },
+    {
+      "speech": "मुझे पता था जवाब कहाँ है.",
+      "hinglish": "Mujhe pata tha jawaab kahan hai.",
+      "english": "I knew where the answer was."
+    },
+    {
+      "speech": "बारह सैंतालीस पर मैं वीर के घर में घुसा. दो सौ बारह डब्बे, फ़र्श से छत तक. मेरे जाते ही सब चुप हो गए.",
+      "hinglish": "Barah saintaalis par main Veer ke ghar mein ghusa. Do sau barah dabbe, farsh se chhat tak. Mere jaate hi sab chup ho gaye.",
+      "english": "At twelve forty-seven I broke into Veer's house. Two hundred and twelve boxes, floor to roof. They all went quiet when I walked in.",
+      "part": {
+        "hinglish": "Sabse purana",
+        "english": "The oldest one"
+      }
+    },
+    {
+      "speech": "सबसे नीचे, सबसे पुराना डब्बा था. उस पर वीर का अपना नाम था. Number, एक.",
+      "hinglish": "Sabse neeche, sabse purana dabba tha. Us par Veer ka apna naam tha. Number, ek.",
+      "english": "At the very bottom was the oldest box. It had Veer's own name on it. The number was one."
+    },
+    {
+      "speech": "अंदर से एक बच्चे की आवाज़ आई. उसने कहा, मैं वीर हूँ. बाहर जो घूम रहा है, वो मैं नहीं हूँ.",
+      "hinglish": "Andar se ek bachche ki awaaz aayi. Usne kaha, main Veer hoon. Bahar jo ghoom raha hai, wo main nahi hoon.",
+      "english": "A child's voice came from inside. It said, I'm Veer. The one walking around out there isn't me."
+    }
+  ],
+  "fork": {
+    "question": {
+      "speech": "वीर का डब्बा खोलूँ, या बाहर वाले से सच पूछूँ?",
+      "hinglish": "Veer ka dabba kholoon, ya bahar wale se sach poochhoon?",
+      "english": "Do I open Veer's box, or ask the one outside for the truth?"
+    },
+    "A": {
+      "hinglish": "Dabba khol do",
+      "english": "Open his box",
+      "means": "Open the oldest box, the one with Veer's own name on it."
+    },
+    "B": {
+      "hinglish": "Bahar wale se poochho",
+      "english": "Ask the one outside",
+      "means": "Turn around and make the Veer standing outside tell the truth."
+    }
+  }
+}
