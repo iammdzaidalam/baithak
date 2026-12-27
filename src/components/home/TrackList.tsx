@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { audioKey, useAudioManifest } from "@/lib/audio";
+import { audioKey, manifest } from "@/lib/audio";
 import { mmss } from "@/lib/clock";
 import { EPISODE_COUNT } from "@/lib/config";
 import { episodeIdFor, useAppState, useT } from "@/lib/store";
@@ -10,7 +10,6 @@ import type { Progress, StoryStatus } from "@/lib/types";
 /** Titles ahead of you stay hidden. */
 export function TrackList({ progress, status }: { progress: Progress; status: StoryStatus }) {
   const on = progress.path.length + 1; // the last episode that is open
-  const manifest = useAudioManifest();
   const { lang } = useAppState();
   const t = useT();
 
@@ -22,7 +21,7 @@ export function TrackList({ progress, status }: { progress: Progress; status: St
         const open = number <= on;
         const heard = open && progress.heard.includes(id);
         const now = number === on && status.kind === "episode_ready";
-        const length = manifest?.length[audioKey(lang, id)];
+        const length = manifest.length[audioKey(lang, id)];
         const row = (
           <>
             <span className="w-3 text-ink-soft tabular-nums">{number}</span>

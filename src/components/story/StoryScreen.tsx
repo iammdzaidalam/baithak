@@ -3,7 +3,7 @@ import { Deck } from "@/components/room/Deck";
 import { StartOver } from "@/components/home/StartOver";
 import { ButtonLink, LINK } from "@/components/ui/Button";
 import { Screen } from "@/components/ui/Screen";
-import { audioKey, audioUrl, useAudioManifest } from "@/lib/audio";
+import { audioKey, audioUrl, manifest } from "@/lib/audio";
 import { useHydrated } from "@/lib/clock";
 import { EPISODE_COUNT } from "@/lib/config";
 import { episodeIdFor, storyStatus, useAppState, useT } from "@/lib/store";
@@ -14,7 +14,6 @@ import { ForkPanel } from "./ForkPanel";
 export function StoryScreen() {
   const hydrated = useHydrated();
   const state = useAppState();
-  const manifest = useAudioManifest();
   const t = useT();
   const { lang, progress } = state;
   const status = storyStatus(state);
@@ -22,7 +21,7 @@ export function StoryScreen() {
   const episode = getEpisode(id);
   const key = audioKey(lang, id);
 
-  if (!hydrated || !manifest || !episode)
+  if (!hydrated || !episode)
     return (
       <Screen
         shot="player"
