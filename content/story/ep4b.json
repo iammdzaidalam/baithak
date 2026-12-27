@@ -1,0 +1,89 @@
+{
+  "id": "ep4b",
+  "number": 4,
+  "title": {
+    "hinglish": "Khokhla",
+    "english": "Hollow"
+  },
+  "lines": [
+    {
+      "speech": "मैंने अपनी कोशिशें गिनीं, साँस ली, और बाहर वाले की तरफ़ मुड़ गया.",
+      "hinglish": "Maine apni koshishein gini, saans li, aur bahar wale ki taraf mud gaya.",
+      "english": "I counted my attempts, took a breath, and turned to the one outside.",
+      "part": {
+        "hinglish": "Sach",
+        "english": "The truth"
+      },
+      "own": {
+        "speech": "मैंने अपनी कोशिशें गिनीं. {work}, {n}. {detail} फिर साँस ली, और बाहर वाले की तरफ़ मुड़ गया.",
+        "hinglish": "Maine apni koshishein gini. {work}, {n}. {detail} Phir saans li, aur bahar wale ki taraf mud gaya.",
+        "english": "I counted my attempts. {work}, {n}. {detail} Then I took a breath, and turned to the one outside."
+      }
+    },
+    {
+      "speech": "मैंने पूछा, तू कौन है. वो हँसा नहीं. पहली बार.",
+      "hinglish": "Maine poochha, tu kaun hai. Wo hansa nahi. Pehli baar.",
+      "english": "I asked, who are you. He didn't laugh. For the first time."
+    },
+    {
+      "speech": "उसने अपनी छाती पर दस्तक दी. अंदर से ख़ाली आवाज़ आई. गत्ते की.",
+      "hinglish": "Usne apni chhaati par dastak di. Andar se khaali awaaz aayi. Gatte ki.",
+      "english": "He knocked on his own chest. It sounded empty. Like cardboard."
+    },
+    {
+      "speech": "बोला, वीर ने ज़िंदगी में बस एक काम छोड़ा था. एक पतंग. नौ साल की उम्र में. उसने कहा, कोई और बना दे.",
+      "hinglish": "Bola, Veer ne zindagi mein bas ek kaam chhoda tha. Ek patang. Nau saal ki umar mein. Usne kaha, koi aur bana de.",
+      "english": "He said, Veer gave up on only one thing in his life. A kite. When he was nine. He said, let someone else make it.",
+      "part": {
+        "hinglish": "Patang",
+        "english": "The kite"
+      }
+    },
+    {
+      "speech": "और मैं आ गया. मैंने पतंग नहीं बनाई. मैं वीर बन गया.",
+      "hinglish": "Aur main aa gaya. Maine patang nahi banayi. Main Veer ban gaya.",
+      "english": "And I came. I didn't make the kite. I became Veer."
+    },
+    {
+      "speech": "मैं वो हूँ, जो तब बचता है, जब कोई अपना काम किसी और को दे देता है.",
+      "hinglish": "Main wo hoon, jo tab bachta hai, jab koi apna kaam kisi aur ko de deta hai.",
+      "english": "I'm what's left when someone hands their work to somebody else."
+    },
+    {
+      "speech": "दीवार काँपी. दो सौ बारह डब्बे एक साथ दस्तक देने लगे.",
+      "hinglish": "Deewar kaanpi. Do sau barah dabbe ek saath dastak dene lage.",
+      "english": "The wall shook. Two hundred and twelve boxes started knocking at once.",
+      "part": {
+        "hinglish": "Maachis",
+        "english": "The match"
+      }
+    },
+    {
+      "speech": "मेरे डब्बे पर number बदल रहा था. पाँच. चार. तीन. दो. एक.",
+      "hinglish": "Mere dabbe par number badal raha tha. Paanch. Chaar. Teen. Do. Ek.",
+      "english": "The number on my box was changing. Five. Four. Three. Two. One."
+    },
+    {
+      "speech": "उसने जेब से माचिस निकाली, और मेरी तरफ़ बढ़ा दी. बोला, सुबह होने से पहले सोच ले. एक तीली, और किसी को कभी कुछ याद नहीं आएगा.",
+      "hinglish": "Usne jeb se maachis nikaali, aur meri taraf badha di. Bola, subah hone se pehle soch le. Ek teeli, aur kisi ko kabhi kuch yaad nahi aayega.",
+      "english": "He took out a matchbox and held it out to me. He said, decide before morning. One match, and nobody will ever remember a thing."
+    }
+  ],
+  "fork": {
+    "question": {
+      "speech": "सारे डब्बे जला दूँ, या सब के घर वापस पहुँचाऊँ?",
+      "hinglish": "Saare dabbe jala doon, ya sab ke ghar wapas pahunchaoon?",
+      "english": "Do I burn every box, or carry them all back home?"
+    },
+    "A": {
+      "hinglish": "Jala do",
+      "english": "Burn them",
+      "means": "Light the match and burn all the boxes at once."
+    },
+    "B": {
+      "hinglish": "Wapas pahunchao",
+      "english": "Carry them back",
+      "means": "Do not burn anything. Return every box to the house it came from."
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "ep4a",
+  "number": 4,
+  "title": {
+    "hinglish": "Patang",
+    "english": "The kite"
+  },
+  "lines": [
+    {
+      "speech": "मैंने अपनी कोशिशें गिनीं, साँस ली, और वीर का डब्बा खोल दिया.",
+      "hinglish": "Maine apni koshishein gini, saans li, aur Veer ka dabba khol diya.",
+      "english": "I counted my attempts, took a breath, and opened Veer's box.",
+      "part": {
+        "hinglish": "Dhakkan",
+        "english": "The lid"
+      },
+      "own": {
+        "speech": "मैंने अपनी कोशिशें गिनीं. {work}, {n}. {detail} फिर साँस ली, और वीर का डब्बा खोल दिया.",
+        "hinglish": "Maine apni koshishein gini. {work}, {n}. {detail} Phir saans li, aur Veer ka dabba khol diya.",
+        "english": "I counted my attempts. {work}, {n}. {detail} Then I took a breath, and opened Veer's box."
+      }
+    },
+    {
+      "speech": "अंदर एक पतंग थी. आधी बनी हुई. काग़ज़ लग चुका था, डोर बाक़ी थी.",
+      "hinglish": "Andar ek patang thi. Aadhi bani hui. Kaagaz lag chuka tha, dor baaki thi.",
+      "english": "Inside was a kite. Half made. The paper was on. The string was still missing."
+    },
+    {
+      "speech": "वीर ने ज़िंदगी में बस एक काम छोड़ा था. ये पतंग. नौ साल की उम्र में.",
+      "hinglish": "Veer ne zindagi mein bas ek kaam chhoda tha. Ye patang. Nau saal ki umar mein.",
+      "english": "Veer had given up on only one thing in his life. This kite. When he was nine."
+    },
+    {
+      "speech": "पीछे से आवाज़ आई. उसे वापस रख दे. मैं मुड़ा. वीर की उँगलियाँ मुड़ नहीं रही थीं.",
+      "hinglish": "Peeche se awaaz aayi. Use wapas rakh de. Main muda. Veer ki ungliyan mud nahi rahi thi.",
+      "english": "A voice behind me said, put it back. I turned. Veer's fingers wouldn't bend.",
+      "part": {
+        "hinglish": "Gatta",
+        "english": "Cardboard"
+      }
+    },
+    {
+      "speech": "वो उँगलियाँ नहीं थीं. गत्ता था. कलाई तक. और धीरे धीरे ऊपर चढ़ रहा था.",
+      "hinglish": "Wo ungliyan nahi thi. Gatta tha. Kalaai tak. Aur dheere dheere upar chadh raha tha.",
+      "english": "They weren't fingers. They were cardboard. Up to the wrist. And it was slowly climbing."
+    },
+    {
+      "speech": "उसने कहा, मैं वीर नहीं हूँ. मैं वो हूँ, जो तब बचता है, जब कोई अपना काम किसी और को दे देता है.",
+      "hinglish": "Usne kaha, main Veer nahi hoon. Main wo hoon, jo tab bachta hai, jab koi apna kaam kisi aur ko de deta hai.",
+      "english": "He said, I'm not Veer. I'm what's left when someone hands their work to somebody else."
+    },
+    {
+      "speech": "दीवार काँपी. दो सौ बारह डब्बे एक साथ दस्तक देने लगे.",
+      "hinglish": "Deewar kaanpi. Do sau barah dabbe ek saath dastak dene lage.",
+      "english": "The wall shook. Two hundred and twelve boxes started knocking at once.",
+      "part": {
+        "hinglish": "Maachis",
+        "english": "The match"
+      }
+    },
+    {
+      "speech": "मेरे डब्बे पर number बदल रहा था. पाँच. चार. तीन. दो. एक.",
+      "hinglish": "Mere dabbe par number badal raha tha. Paanch. Chaar. Teen. Do. Ek.",
+      "english": "The number on my box was changing. Five. Four. Three. Two. One."
+    },
+    {
+      "speech": "उसने गत्ते वाले हाथ से जेब से माचिस निकाली, और मेरी तरफ़ बढ़ा दी. बोला, सुबह होने से पहले सोच ले. एक तीली, और किसी को कभी कुछ याद नहीं आएगा.",
+      "hinglish": "Usne gatte wale haath se jeb se maachis nikaali, aur meri taraf badha di. Bola, subah hone se pehle soch le. Ek teeli, aur kisi ko kabhi kuch yaad nahi aayega.",
+      "english": "With his cardboard hand he took out a matchbox and held it out to me. He said, decide before morning. One match, and nobody will ever remember a thing."
+    }
+  ],
+  "fork": {
+    "question": {
+      "speech": "सारे डब्बे जला दूँ, या सब के घर वापस पहुँचाऊँ?",
+      "hinglish": "Saare dabbe jala doon, ya sab ke ghar wapas pahunchaoon?",
+      "english": "Do I burn every box, or carry them all back home?"
+    },
+    "A": {
+      "hinglish": "Jala do",
+      "english": "Burn them",
+      "means": "Light the match and burn all the boxes at once."
+    },
+    "B": {
+      "hinglish": "Wapas pahunchao",
+      "english": "Carry them back",
+      "means": "Do not burn anything. Return every box to the house it came from."
+    }
+  }
+}
