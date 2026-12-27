@@ -1,5 +1,7 @@
 # Baithak
 
+Live: https://justbaithak.vercel.app
+
 **Your grind writes the plot.** A voice study session where real attempts unlock your next choice in a Hinglish audio story.
 
 Built for the Sarvam Year-End Hackathon 2026, Track 05: Stop Procrastinating.
