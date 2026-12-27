@@ -15,6 +15,9 @@ import type {
 
 const NETWORK_ERR: ApiErr = { ok: false, code: "sarvam_error", message: "Could not reach the server. Try again." };
 
+// A little over the slowest server reply, so a dropped connection never leaves the user waiting.
+const TIMEOUT_MS = 15_000;
+
 interface TurnInput {
   phase: TurnPhase;
   audio?: Blob;
@@ -32,7 +35,7 @@ export async function sendTurn(input: TurnInput): Promise<TurnResult> {
   if (input.text) form.set("text", input.text);
   if (input.context) form.set("context", JSON.stringify(input.context));
   try {
-    const res = await fetch("/api/turn", { method: "POST", body: form });
+    const res = await fetch("/api/turn", { method: "POST", body: form, signal: AbortSignal.timeout(TIMEOUT_MS) });
     return (await res.json()) as TurnResult;
   } catch {
     return NETWORK_ERR;
@@ -45,6 +48,7 @@ async function postJson<T>(path: string, body: unknown): Promise<T | ApiErr> {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify(body),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
     });
     return (await res.json()) as T;
   } catch {
@@ -62,6 +66,7 @@ export async function speak(req: SpeakRequest): Promise<string | null> {
       method: "POST",
       headers: { "content-type": "application/json" },
       body: JSON.stringify(req),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
     });
     if (!res.ok || !(res.headers.get("content-type") ?? "").startsWith("audio/")) return null;
     return URL.createObjectURL(await res.blob());
