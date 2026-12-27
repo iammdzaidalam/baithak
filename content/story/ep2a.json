@@ -1,0 +1,104 @@
+{
+  "id": "ep2a",
+  "number": 2,
+  "title": {
+    "hinglish": "Haath",
+    "english": "The hand"
+  },
+  "lines": [
+    {
+      "speech": "उस रात मैंने पहली बार उस काम को हाथ लगाया. और हर कोशिश पर tape थोड़ी ढीली हुई.",
+      "hinglish": "Us raat maine pehli baar us kaam ko haath lagaya. Aur har koshish par tape thodi dheeli hui.",
+      "english": "That night I touched the work for the first time. And with every attempt, the tape came a little loose.",
+      "part": {
+        "hinglish": "Tape",
+        "english": "Tape"
+      },
+      "own": {
+        "speech": "उस रात मैंने पहली बार उस काम को हाथ लगाया. {work}. {n} कोशिशें. {detail} और हर कोशिश पर tape थोड़ी ढीली हुई.",
+        "hinglish": "Us raat maine pehli baar us kaam ko haath lagaya. {work}. {n} koshishein. {detail} Aur har koshish par tape thodi dheeli hui.",
+        "english": "That night I touched the work for the first time. {work}. {n} attempts. {detail} And with every attempt, the tape came a little loose."
+      }
+    },
+    {
+      "speech": "आख़िरी tape अपने आप खुली. अंदर अँधेरा था. कमरे के अँधेरे से भी गहरा.",
+      "hinglish": "Aakhri tape apne aap khuli. Andar andhera tha. Kamre ke andhere se bhi gehra.",
+      "english": "The last strip opened by itself. It was dark inside. Darker than the room."
+    },
+    {
+      "speech": "मैंने हाथ डाला. कोहनी तक गया. फिर कंधे तक. नीचे कुछ था ही नहीं.",
+      "hinglish": "Maine haath daala. Kohni tak gaya. Phir kandhe tak. Neeche kuch tha hi nahi.",
+      "english": "I reached in. Up to the elbow. Then the shoulder. There was no bottom."
+    },
+    {
+      "speech": "और फिर किसी ने मेरा हाथ पकड़ लिया.",
+      "hinglish": "Aur phir kisi ne mera haath pakad liya.",
+      "english": "And then someone held my hand."
+    },
+    {
+      "speech": "छोटा सा हाथ था. उँगलियों पर स्याही. वैसी ही, जैसी ग्यारह साल की उम्र में मेरी उँगलियों पर लगती थी.",
+      "hinglish": "Chhota sa haath tha. Ungliyon par syaahi. Waisi hi, jaisi gyarah saal ki umar mein meri ungliyon par lagti thi.",
+      "english": "A small hand. Ink on the fingers. The same ink I had on mine when I was eleven.",
+      "part": {
+        "hinglish": "Copy",
+        "english": "The notebook"
+      }
+    },
+    {
+      "speech": "मैंने खींचा. हाथ छूट गया, पर एक copy बाहर आ गई. मेरी पुरानी copy.",
+      "hinglish": "Maine kheencha. Haath chhoot gaya, par ek copy bahar aa gayi. Meri purani copy.",
+      "english": "I pulled. The hand slipped away, but a notebook came out. My old notebook."
+    },
+    {
+      "speech": "उसमें मेरी हर वो कोशिश थी, जो मैंने फाड़ के फेंक दी थी. एक भी पन्ना कम नहीं था.",
+      "hinglish": "Usmein meri har wo koshish thi, jo maine phaad ke phenk di thi. Ek bhi panna kam nahi tha.",
+      "english": "Every attempt I had ever torn up and thrown away was in it. Not one page was missing."
+    },
+    {
+      "speech": "और आख़िरी पन्ने पर एक list थी. जो मैंने नहीं लिखी थी.",
+      "hinglish": "Aur aakhri panne par ek list thi. Jo maine nahi likhi thi.",
+      "english": "And on the last page there was a list. I hadn't written it."
+    },
+    {
+      "speech": "पूरे town के नाम. हलवाई, एक. Teacher, दो. मेरी माँ, तीन.",
+      "hinglish": "Poore town ke naam. Halwai, ek. Teacher, do. Meri maa, teen.",
+      "english": "The whole town was on it. The sweet-maker, one. The teacher, two. My mother, three.",
+      "part": {
+        "hinglish": "List",
+        "english": "The list"
+      }
+    },
+    {
+      "speech": "सबसे नीचे लिखा था, वीर. उसके आगे, दो सौ बारह.",
+      "hinglish": "Sabse neeche likha tha, Veer. Uske aage, do sau barah.",
+      "english": "At the very bottom it said Veer. And next to it, two hundred and twelve."
+    },
+    {
+      "speech": "तभी खिड़की पर उँगली की आवाज़ आई. बाहर वीर खड़ा था. बारिश में, बिल्कुल सूखा.",
+      "hinglish": "Tabhi khidki par ungli ki awaaz aayi. Bahar Veer khada tha. Baarish mein, bilkul sookha.",
+      "english": "Then a finger tapped on the window. Veer was standing outside. In the rain, and completely dry."
+    },
+    {
+      "speech": "उसने कहा, वो डब्बा मुझे दे दे. सुबह तक तू भूल जाएगा कि कभी कुछ शुरू भी किया था.",
+      "hinglish": "Usne kaha, wo dabba mujhe de de. Subah tak tu bhool jaayega ki kabhi kuch shuru bhi kiya tha.",
+      "english": "He said, give me the box. By morning you'll forget you ever started anything."
+    }
+  ],
+  "fork": {
+    "question": {
+      "speech": "डब्बा वीर को दे दूँ, या अपने पास रखूँ?",
+      "hinglish": "Dabba Veer ko de doon, ya apne paas rakhoon?",
+      "english": "Do I give Veer the box, or keep it?"
+    },
+    "A": {
+      "hinglish": "Veer ko de do",
+      "english": "Give it to Veer",
+      "means": "Hand the box over to Veer. Let him take it and forget about the work."
+    },
+    "B": {
+      "hinglish": "Apne paas rakho",
+      "english": "Keep it",
+      "means": "Refuse Veer. Keep the box and keep working on what is inside."
+    }
+  }
+}

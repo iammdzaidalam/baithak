@@ -1,0 +1,99 @@
+{
+  "id": "ep2b",
+  "number": 2,
+  "title": {
+    "hinglish": "Deewar",
+    "english": "The wall"
+  },
+  "lines": [
+    {
+      "speech": "उस रात मैंने पहली बार उस काम को हाथ लगाया. फिर डब्बा पीठ पर बाँधा, और निकल पड़ा.",
+      "hinglish": "Us raat maine pehli baar us kaam ko haath lagaya. Phir dabba peeth par baandha, aur nikal pada.",
+      "english": "That night I touched the work for the first time. Then I tied the box to my back and walked out.",
+      "part": {
+        "hinglish": "Aakhri ghar",
+        "english": "The last house"
+      },
+      "own": {
+        "speech": "उस रात मैंने पहली बार उस काम को हाथ लगाया. {work}. {n} कोशिशें. {detail} फिर डब्बा पीठ पर बाँधा, और निकल पड़ा.",
+        "hinglish": "Us raat maine pehli baar us kaam ko haath lagaya. {work}. {n} koshishein. {detail} Phir dabba peeth par baandha, aur nikal pada.",
+        "english": "That night I touched the work for the first time. {work}. {n} attempts. {detail} Then I tied the box to my back and walked out."
+      }
+    },
+    {
+      "speech": "वीर का घर town का आख़िरी घर है. बारिश हर छत पर गिर रही थी. उसकी छत पर नहीं.",
+      "hinglish": "Veer ka ghar town ka aakhri ghar hai. Baarish har chhat par gir rahi thi. Uski chhat par nahi.",
+      "english": "Veer's house is the last one in town. Rain was falling on every roof. Not on his."
+    },
+    {
+      "speech": "दरवाज़ा खुला था. अंदर ना कुर्सी, ना bed, ना एक भी photo. सिर्फ़ दीवारें.",
+      "hinglish": "Darwaza khula tha. Andar na kursi, na bed, na ek bhi photo. Sirf deewarein.",
+      "english": "The door was open. No chair, no bed, not one photo. Only walls."
+    },
+    {
+      "speech": "मैंने दीवार पर हाथ रखा. दीवार ने दस्तक दी.",
+      "hinglish": "Maine deewar par haath rakha. Deewar ne dastak di.",
+      "english": "I put my hand on the wall. The wall knocked."
+    },
+    {
+      "speech": "वो दीवार नहीं थी. डब्बे थे. फ़र्श से छत तक.",
+      "hinglish": "Wo deewar nahi thi. Dabbe the. Farsh se chhat tak.",
+      "english": "It wasn't a wall. It was boxes. From the floor to the roof.",
+      "part": {
+        "hinglish": "Do sau barah",
+        "english": "Two hundred and twelve"
+      }
+    },
+    {
+      "speech": "हर एक पर किसी का नाम. हलवाई. Teacher. मेरी माँ.",
+      "hinglish": "Har ek par kisi ka naam. Halwai. Teacher. Meri maa.",
+      "english": "Each one had a name on it. The sweet-maker. The teacher. My mother."
+    },
+    {
+      "speech": "हम सोचते थे काम ख़त्म हुआ, तो डब्बा ग़ायब हुआ. डब्बे ग़ायब नहीं होते थे. यहाँ आते थे.",
+      "hinglish": "Hum sochte the kaam khatam hua, toh dabba gayab hua. Dabbe gayab nahi hote the. Yahan aate the.",
+      "english": "We thought the work got done, so the box disappeared. The boxes never disappeared. They came here."
+    },
+    {
+      "speech": "मैंने गिने. दो सौ बारह.",
+      "hinglish": "Maine gine. Do sau barah.",
+      "english": "I counted them. Two hundred and twelve."
+    },
+    {
+      "speech": "बीच में एक जगह ख़ाली थी. ठीक मेरे डब्बे जितनी. और उस जगह पर पहले से लिखा था, सात.",
+      "hinglish": "Beech mein ek jagah khaali thi. Theek mere dabbe jitni. Aur us jagah par pehle se likha tha, saat.",
+      "english": "In the middle there was one empty space. Exactly the size of my box. And above it, already written, was seven.",
+      "part": {
+        "hinglish": "Khaali jagah",
+        "english": "The empty space"
+      }
+    },
+    {
+      "speech": "पीछे दरवाज़ा बंद हुआ. वीर खड़ा था. बारिश से आया था, पर बिल्कुल सूखा.",
+      "hinglish": "Peeche darwaza band hua. Veer khada tha. Baarish se aaya tha, par bilkul sookha.",
+      "english": "The door shut behind me. Veer was standing there. He had come in from the rain, completely dry."
+    },
+    {
+      "speech": "उसने कहा, चार साल से तेरी जगह रखी है. वो डब्बा मुझे दे दे. सुबह तक तू भूल जाएगा कि कभी कुछ शुरू भी किया था.",
+      "hinglish": "Usne kaha, chaar saal se teri jagah rakhi hai. Wo dabba mujhe de de. Subah tak tu bhool jaayega ki kabhi kuch shuru bhi kiya tha.",
+      "english": "He said, I've kept your place for four years. Give me the box. By morning you'll forget you ever started anything."
+    }
+  ],
+  "fork": {
+    "question": {
+      "speech": "डब्बा वीर को दे दूँ, या अपने पास रखूँ?",
+      "hinglish": "Dabba Veer ko de doon, ya apne paas rakhoon?",
+      "english": "Do I give Veer the box, or keep it?"
+    },
+    "A": {
+      "hinglish": "Veer ko de do",
+      "english": "Give it to Veer",
+      "means": "Hand the box over to Veer. Let him take it and forget about the work."
+    },
+    "B": {
+      "hinglish": "Apne paas rakho",
+      "english": "Keep it",
+      "means": "Refuse Veer. Keep the box and keep working on what is inside."
+    }
+  }
+}
