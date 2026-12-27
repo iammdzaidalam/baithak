@@ -1,0 +1,87 @@
+{
+  "id": "ep5b",
+  "number": 5,
+  "title": {
+    "hinglish": "Wapas",
+    "english": "Carried home"
+  },
+  "lines": [
+    {
+      "speech": "मैंने माचिस जेब में रखी, और पहला डब्बा उठाया. जितनी कोशिशें थीं, उतने चक्कर लगाए.",
+      "hinglish": "Maine maachis jeb mein rakhi, aur pehla dabba uthaya. Jitni koshishein thi, utne chakkar lagaye.",
+      "english": "I put the matches in my pocket and picked up the first box. I made as many trips as I'd made attempts.",
+      "part": {
+        "hinglish": "Do sau barah ghar",
+        "english": "Every door"
+      },
+      "own": {
+        "speech": "मैंने माचिस जेब में रखी, और पहला डब्बा उठाया. {n} कोशिशें थीं, तो {n} चक्कर. {work}. {detail}",
+        "hinglish": "Maine maachis jeb mein rakhi, aur pehla dabba uthaya. {n} koshishein thi, toh {n} chakkar. {work}. {detail}",
+        "english": "I put the matches in my pocket and picked up the first box. {n} attempts, so {n} trips. {work}. {detail}"
+      }
+    },
+    {
+      "speech": "दो सौ बारह डब्बे. एक रात. मेरे कंधे आज भी याद रखते हैं.",
+      "hinglish": "Do sau barah dabbe. Ek raat. Mere kandhe aaj bhi yaad rakhte hain.",
+      "english": "Two hundred and twelve boxes. One night. My shoulders still remember it."
+    },
+    {
+      "speech": "हलवाई ने अपना डब्बा खोला, और वहीं सड़क पर बैठ गया. बीस साल पुरानी एक मिठाई थी. आधी. उसने कहा, इसका नाम याद आ गया.",
+      "hinglish": "Halwai ne apna dabba khola, aur wahin sadak par baith gaya. Bees saal purani ek mithai thi. Aadhi. Usne kaha, iska naam yaad aa gaya.",
+      "english": "The sweet-maker opened his and sat down right there on the road. It was a sweet from twenty years ago. Half made. He said, I remember its name."
+    },
+    {
+      "speech": "सुबह होते होते एक ही डब्बा बचा था. वीर का. और उसका कोई घर नहीं था.",
+      "hinglish": "Subah hote hote ek hi dabba bacha tha. Veer ka. Aur uska koi ghar nahi tha.",
+      "english": "By sunrise there was one box left. Veer's. And it had no house to go to.",
+      "part": {
+        "hinglish": "Aakhri dabba",
+        "english": "The last box"
+      }
+    },
+    {
+      "speech": "तो मैंने उसे अपनी table पर रखा, और डोर बाँध दी. ढक्कन अपने आप खुला.",
+      "hinglish": "Toh maine use apni table par rakha, aur dor baandh di. Dhakkan apne aap khula.",
+      "english": "So I put it on my table and tied the string to the kite. The lid opened by itself."
+    },
+    {
+      "speech": "एक नौ साल का बच्चा बाहर निकला. बोला, कितनी देर लगा दी. और पतंग ले के भाग गया.",
+      "hinglish": "Ek nau saal ka bachcha bahar nikla. Bola, kitni der laga di. Aur patang le ke bhaag gaya.",
+      "english": "A nine-year-old boy climbed out. He said, what took you so long. Then he grabbed the kite and ran."
+    },
+    {
+      "speech": "मेरा अपना डब्बा कोने में पड़ा था. खुला हुआ. काम अब भी अधूरा. पर उस पर कोई number नहीं था.",
+      "hinglish": "Mera apna dabba kone mein pada tha. Khula hua. Kaam ab bhi adhoora. Par us par koi number nahi tha.",
+      "english": "My own box was lying in the corner. Open. The work was still unfinished. But there was no number on it."
+    },
+    {
+      "speech": "इस town में लोग अब भी काम अधूरा छोड़ते हैं. बस अब कोई नहीं हँसता.",
+      "hinglish": "Is town mein log ab bhi kaam adhoora chhodte hain. Bas ab koi nahi hansta.",
+      "english": "In this town, people still leave work unfinished. It's just that nobody laughs any more.",
+      "part": {
+        "hinglish": "Naya dabba",
+        "english": "A new box"
+      }
+    },
+    {
+      "speech": "मेरी table अब सिर्फ़ table है. मुझे लगा, कहानी यहीं ख़त्म हुई.",
+      "hinglish": "Meri table ab sirf table hai. Mujhe laga, kahani yahin khatam hui.",
+      "english": "My table is only a table now. I thought the story ended there."
+    },
+    {
+      "speech": "फिर कल रात, बारह सैंतालीस पर, दरवाज़े पर एक और डब्बा आया.",
+      "hinglish": "Phir kal raat, barah saintaalis par, darwaze par ek aur dabba aaya.",
+      "english": "Then last night, at twelve forty-seven, one more box came to my door."
+    },
+    {
+      "speech": "उस पर मेरा नाम नहीं था. वीर का भी नहीं.",
+      "hinglish": "Us par mera naam nahi tha. Veer ka bhi nahi.",
+      "english": "It didn't have my name on it. It didn't have Veer's."
+    },
+    {
+      "speech": "उस पर लिखा था, तुम्हारा नाम.",
+      "hinglish": "Us par likha tha, tumhara naam.",
+      "english": "It had yours."
+    }
+  ]
+}
